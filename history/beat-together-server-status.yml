@@ -1,7 +1,7 @@
 url: $BT_STATUS
-status: up
+status: down
 code: 200
-responseTime: 392
-lastUpdated: 2026-12-26T03:38:30.536Z
+responseTime: 31
+lastUpdated: 2026-12-26T17:02:39.555Z
 startTime: 2021-05-14T16:41:32.000Z
 generator: Upptime <https://github.com/upptime/upptime>
